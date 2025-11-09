@@ -1,0 +1,38 @@
+==============================================
+  INSTRUCTIONS: Paste Your Gemini API Key
+==============================================
+
+STEP 1: Create .env file in the backend folder
+-----------------------------------------------
+1. Open the backend folder: C:\Users\BHUMI\OneDrive\Desktop\chatbot\backend
+2. Create a new file named: .env
+   (Note: The file should start with a dot, so it's .env not env.txt)
+
+STEP 2: Add your API key
+-------------------------
+Open the .env file and paste this content (replace YOUR_API_KEY with your actual key):
+
+GEMINI_API_KEY=YOUR_API_KEY_HERE
+
+Example:
+GEMINI_API_KEY=AIzaSyBxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+STEP 3: Save the file
+---------------------
+Save the .env file in the backend folder.
+
+STEP 4: Start the server
+-------------------------
+Run these commands in PowerShell:
+
+cd backend
+.\venv\Scripts\activate
+uvicorn main:app --reload --port 8000
+
+STEP 5: Verify it's working
+----------------------------
+You should see:
+✅ Gemini API configured successfully with gemini-2.0-flash-exp
+INFO:     Uvicorn running on http://0.0.0.0:8000
+
+==============================================
